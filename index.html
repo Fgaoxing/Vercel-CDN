@@ -2,12 +2,13 @@
 <html lang="zh-cn">
 <head>
     <meta charset="UTF-8">
-    <title>Vercel</title>
+    <title>Vercel CDN - 基于 Vercel 的加速方案</title>
     <link href="https://jsd.onmicrosoft.cn/gh/Hexo-theme-Jian/static/css/grid.css" rel="stylesheet">
     <link href="https://assets.vercel.com/image/upload/front/favicon/vercel/favicon.ico" rel="icon shortcut"
           type="image/x-icon">
-     <meta name="keywords" content="Vercel,CDN,Vercel CDN,vercel.cdn,Fgaoxing">
-     <meta name="description" content="利用CNAME负载均衡实现的Vercel加速CDN，利用大环陆节点，达到接近付费CDN水准，免费且上手简单，在博客圈广受好评">
+    <meta name="keywords" content="Vercel,CDN,Vercel CDN,vercel.cdn,Fgaoxing">
+    <meta name="description" content="利用 CNAME 实现的 Vercel 加速 CDN，免费且上手简单。">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 <body>
 <div class="logo card">
@@ -19,7 +20,13 @@
     <span class="color-blue-full">CDN</span>
 </div>
 <div class="card">
-    <div style="color:red">请将域名解析更换只vercel官方的CNAME/IP, 本站不再提供服务！！</div>
+    <p style="margin:0 0 10px 0;"><strong>使用方法</strong></p>
+    1. 在 Vercel 绑定你的域名<br/>
+    2. 将你的域名 CNAME 指向 <code>vercel.cdn.fgx0.cn</code><br/>
+    3. 等待 DNS 生效，完成
+</div>
+<div class="card screenshot">
+    <img alt="CNAME 设置示意" src="./assets/cname-setup.svg">
 </div>
 <style>
     body {
@@ -42,6 +49,7 @@
 
     .screenshot img {
         width: 100%;
+        display: block;
     }
 
     .logo {
@@ -55,6 +63,12 @@
         padding: 3px;
         font-size: 13px;
         margin: 3px;
+    }
+
+    code {
+        background: #f3f4f6;
+        padding: 2px 6px;
+        border-radius: 4px;
     }
 </style>
 </body>
