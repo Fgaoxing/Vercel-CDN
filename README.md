@@ -65,6 +65,7 @@ vercel.cdn.yt-blog.top -> vercel.cdn.fgx0.cn
 
 ## 注意事项
 
+- 请勿用于违法违规项目，否则后果自负。
 - 请勿在代码/配置中继续使用旧域名 `vercel.cdn.yt-blog.top`。
 - 如果你是通过 CNAME 接入，只需修改 DNS 记录值，无需改动业务代码。
 - DNS 生效时间取决于你的服务商与 TTL，通常几分钟到数小时不等。
